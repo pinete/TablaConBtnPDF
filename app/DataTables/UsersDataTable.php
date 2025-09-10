@@ -69,16 +69,18 @@ class UsersDataTable extends DataTable
                         Button::make('pdf'),
                         Button::make('print'),
                         // Reemplazo Print por una instancia personalizada
-                        /*Button::raw([
-                            'extend' => 'print',
-                            'text' => 'Imprimir',
-                            'title' => 'Listado de usuarios',
-                            'autoPrint' => true,
-                            'customize' => 'function (win) {
-                                $(win.document.body)
-                                    .css("font-size", "10pt")
-                                    .prepend("<h3 style=\"text-align:center;\">Listado de usuarios</h3>");
-                            }',
+                        /*
+                        Button::raw([
+                            [
+                                'extend' => 'print',
+                                'text' => 'Imprimir',
+                                'title' => 'Listado de usuarios',
+                                'customize' => 'function (win) {
+                                    setTimeout(function() {
+                                        win.print();
+                                    }, 500);
+                                }',
+                            ],
                         ]),
                         */
                         Button::make('reset'),
